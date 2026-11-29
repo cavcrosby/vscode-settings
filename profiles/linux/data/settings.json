@@ -40,6 +40,10 @@
     "*.log.*": "log",
     ".rc": "shellscript",
   },
+  "files.watcherExclude": {
+    "**/.cache/*/**": true,
+    "**/node_modules/*/**": true,
+  },
   "files.insertFinalNewline": true,
   "git.addAICoAuthor": "off",
   "git.enableCommitSigning": true,
@@ -101,5 +105,5 @@
   "workbench.iconTheme": "vscode-icons",
   "workbench.settings.editor": "json",
   "workbench.settings.enableNaturalLanguageSearch": false,
-  "workbench.startupEditor": "none"
+  "workbench.startupEditor": "none",
 }
